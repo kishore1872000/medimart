@@ -1,0 +1,26 @@
+﻿node.exe : npm warn Unknown 
+user config 
+"legacy-peer-deeps". This 
+will stop working in the 
+next major version of npm.
+At line:1 char:1
++ & "C:\Program 
+Files\nodejs/node.exe" "C:\Us
+ers\dell\AppData\Roaming\n 
+...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~
+    + CategoryInfo           
+   : NotSpecified: (npm war  
+  n Unknow...version of np   
+ m.:String) [], RemoteExc    
+eption
+    + FullyQualifiedErrorId  
+   : NativeCommandError
+ 
+src/pages/HomePage.tsx(7,25): error TS2307: Cannot find module '../Assets/landing.png' or its corresponding type declarations.
+src/pages/HomePage.tsx(146,42): error TS2322: Type '{ key: number; product: Product; onDetails: (p: Product) => void; onAddToCart: (p: Product) => void; }' is not assignable to type 'ProductCardProps'.
+  Property 'key' does not exist on type 'ProductCardProps'.
+src/pages/ShopPage.tsx(136,46): error TS2322: Type '{ key: any; product: any; onDetails: (p: Product) => void; onAddToCart: (p: Product) => void; }' is not assignable to type 'ProductCardProps'.
+  Property 'key' does not exist on type 'ProductCardProps'.

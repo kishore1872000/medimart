@@ -1,0 +1,93 @@
+[
+  {
+    "id": "m13",
+    "name": "Antiseptic Liquid",
+    "price": "5.99",
+    "description": "Effective antiseptic solution for cleaning wounds and preventing infections.",
+    "image": "image/Antiseptic Liquid.png",
+    "manufacturer": "Dettol Healthcare Pvt Ltd",
+    "category": "Personal Care",
+    "rating": 4.5,
+    "availability": true,
+    "popularity": 87,
+    "discount": 10
+  },
+  {
+    "id": "m14",
+    "name": "Blood Pressure Monitor",
+    "price": "11.99",
+    "description": "Digital automatic blood pressure monitor for accurate home readings.",
+    "image": "image/Blood Pressure Monitor.png",
+    "manufacturer": "Omron Healthcare",
+    "category": "Medical Devices",
+    "rating": 4.7,
+    "availability": true,
+    "popularity": 92,
+    "discount": 15
+  },
+  {
+    "id": "m15",
+    "name": "Cough Syrup Plus",
+    "price": "11.99",
+    "description": "Relieves cough, throat irritation, and chest congestion effectively.",
+    "image": "image/Cough Syrup Plus.png",
+    "manufacturer": "Benadryl Pharma",
+    "category": "Syrups",
+    "rating": 4.3,
+    "availability": true,
+    "popularity": 75,
+    "discount": 5
+  },
+  {
+    "id": "m16",
+    "name": "Digital Thermometer",
+    "price": "11.99",
+    "description": "Fast and accurate digital thermometer for body temperature measurement.",
+    "image": "image/Digital Thermometer.png",
+    "manufacturer": "Dr. Morepen",
+    "category": "Medical Devices",
+    "rating": 4.6,
+    "availability": true,
+    "popularity": 89,
+    "discount": 12
+  },
+  {
+    "id": "m17",
+    "name": "Ibuprofen 200mg",
+    "price": "11.99",
+    "description": "Pain relief tablets for fever, headache, and body pain.",
+    "image": "image/Ibuprofen 200mg.png",
+    "manufacturer": "Cipla Ltd",
+    "category": "Tablets",
+    "rating": 4.4,
+    "availability": true,
+    "popularity": 80,
+    "discount": 8
+  },
+  {
+    "id": "m18",
+    "name": "Paracetamol 500mg",
+    "price": "11.99",
+    "description": "Effective tablet for fever and mild to moderate pain relief.",
+    "image": "image/Paracetamol 500mg.png",
+    "manufacturer": "Sun Pharma",
+    "category": "Tablets",
+    "rating": 4.8,
+    "availability": true,
+    "popularity": 95,
+    "discount": 20
+  },
+  {
+    "id": "m19",
+    "name": "Vitamin C Gummies",
+    "price": "11.99",
+    "description": "Boost immunity with delicious Vitamin C chewable gummies.",
+    "image": "image/Vitamin C Gummies.png",
+    "manufacturer": "HealthVit",
+    "category": "Personal Care",
+    "rating": 4.6,
+    "availability": false,
+    "popularity": 70,
+    "discount": 10
+  }
+]
